@@ -1,10 +1,167 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ef631a3f-970a-40b6-9a05-0c6820498215" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/BrassSection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/OrchestraSection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/PercussionSection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/SectionNames.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/StringsSection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/WoodwindSection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/codefirstgirls/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="5" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "bmh333"
   }
-}</component>
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:bmh333/javaAssignment1.git",
+    "accountId": "738d6f56-9bec-4339-ac83-36999ddcca3c"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000001399099243" />
+      <entry key="S5" value="1.0018237700964645" />
+      <entry key="S10" value="1.0472332119716121" />
+      <entry key="S30" value="1.6194522461403351" />
+      <entry key="S60" value="2.662350182790025" />
+      <entry key="M2" value="6.3226620564003895" />
+      <entry key="M5" value="19.700306802948255" />
+      <entry key="M10" value="39.177976066055066" />
+      <entry key="M15" value="58.8982426054943" />
+      <entry key="M30" value="115.31976436980278" />
+      <entry key="H1" value="192.6102794023989" />
+      <entry key="H2" value="264.707861821216" />
+      <entry key="H4" value="315.69456233181216" />
+      <entry key="D1" value="368.9381242541738" />
+      <entry key="W1" value="379.245263224742" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.0550626233969684E-67" />
+      <entry key="MS500" value="4.5979581293621384E-14" />
+      <entry key="S2" value="4.630642504041344E-4" />
+      <entry key="S5" value="0.046386602026835394" />
+      <entry key="S10" value="0.21915358754762748" />
+      <entry key="S30" value="0.7556040705935577" />
+      <entry key="S60" value="1.171258675511981" />
+      <entry key="M2" value="1.5512574175253373" />
+      <entry key="M5" value="2.0919244297890773" />
+      <entry key="M10" value="2.7707433857231245" />
+      <entry key="M15" value="3.542435497747314" />
+      <entry key="M30" value="6.227898639755199" />
+      <entry key="H1" value="10.537448289512069" />
+      <entry key="H2" value="14.835883343628257" />
+      <entry key="H4" value="17.953853761073177" />
+      <entry key="D1" value="21.249451493468264" />
+      <entry key="W1" value="21.890736667289246" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.386616246528922E-6" />
+      <entry key="MS500" value="0.0673583215652302" />
+      <entry key="S2" value="0.5096129372780904" />
+      <entry key="S5" value="0.7957599131244519" />
+      <entry key="S10" value="1.0924504004180067" />
+      <entry key="S30" value="2.2392267301174895" />
+      <entry key="S60" value="3.7189204381103975" />
+      <entry key="M2" value="7.775823712797606" />
+      <entry key="M5" value="21.708513966858842" />
+      <entry key="M10" value="41.87614966753688" />
+      <entry key="M15" value="62.37167919637529" />
+      <entry key="M30" value="121.4832203918351" />
+      <entry key="H1" value="203.09457071798357" />
+      <entry key="H2" value="279.50731070397603" />
+      <entry key="H4" value="333.62670386783105" />
+      <entry key="D1" value="390.1833482582214" />
+      <entry key="W1" value="401.1353791267442" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3GbIYRMiN6xLwbM4r3YTJcnyRhx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "initialSetup",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/BethHobbs/Documents/CFG/+Masters/assignments/javaAssignment1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.26222.65" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ef631a3f-970a-40b6-9a05-0c6820498215" name="Changes" comment="" />
+      <created>1784233889064</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784233889064</updated>
+      <workItem from="1784233890091" duration="9235000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
