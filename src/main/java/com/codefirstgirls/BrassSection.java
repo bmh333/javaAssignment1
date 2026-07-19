@@ -14,7 +14,7 @@ public class BrassSection extends OrchestraSection {
         if (selectedNumber > brassInstruments.length) {
             // use one of the getters or setters
             // use the ENUM at least twice
-            System.out.println("SORRY! TOO MANY! THERE ARE ONLY " + SectionNames.BRASS.getInstrumentTypes() + "INSTRUMENTS IN THE BRASS SECTION OF A TYPICAL ORCHESTRA!\nTHEY ARE:");
+            System.out.println("SORRY! TOO MANY! THERE ARE ONLY " + SectionNames.BRASS.getInstrumentTypes() + " INSTRUMENTS IN THE BRASS SECTION OF A TYPICAL ORCHESTRA!\nTHEY ARE:");
             selectedNumber = 4;
         }
 
