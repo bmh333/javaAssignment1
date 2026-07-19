@@ -16,7 +16,7 @@ public abstract class OrchestraSection {
     //shared method
     //create at least one public, void method
     public void printSelected(){
-        System.out.println("YOU HAVE CHOSEN " + selectedNumber + " INSTANCES OF THE " + sectionName + "  SECTION");
+        System.out.println("YOU HAVE CHOSEN " + selectedNumber + " INSTANCES OF THE " + sectionName + " SECTION");
     }
 
     //abstract method

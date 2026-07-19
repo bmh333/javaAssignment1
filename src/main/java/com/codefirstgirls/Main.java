@@ -1,6 +1,9 @@
 package com.codefirstgirls;
 
 import java.util.Scanner;
+
+import static com.codefirstgirls.ManageInput.*;
+
 // idea: create objects from instruments as sections of the orchestra
 public class Main {
 
@@ -11,6 +14,7 @@ public class Main {
         //create an object of any non-primitive class
         //initiate integer for amountToCreate
         Integer amountToCreate = null;
+        OrchestraSection chosenSection = null;
 
         System.out.println("WELCOME TO THE INSTRUMENT GENERATOR");
         System.out.println("*******************************");
@@ -27,24 +31,24 @@ public class Main {
         //apply string methods to ensure text is pulled into the program the way I want
         String sectionChoice = scanner.nextLine().toUpperCase().trim();
 
-        //switch statement to initiate next input
-        switch (sectionChoice){
-            case ("BRASS"),
-                 ("STRINGS"),
-                 ("PERCUSSION"),
-                 ("WOODWIND"):
-                //if input is correct
-                System.out.println("HOW MANY TYPES OF INSTRUMENT FROM THIS SECTION WOULD YOU LIKE TO DISPLAY?");
-                amountToCreate = scanner.nextInt();
-                break;
-            default:
-                System.out.println("Please check your input");
-                //ideally need to figure out if there is a way this can restart rather than end the program
+        //restart program after an incorrect input
+        while (sectionChoice != null) {
+            //switch statement to initiate next input
+            switch (sectionChoice) {
+                case ("BRASS"),
+                     ("STRINGS"),
+                     ("PERCUSSION"),
+                     ("WOODWIND"):
+                    //if input is correct
+                    amountToCreate = ManageInput.parseInt();
+                    break;
+                default:
+                    System.out.println("Please check your input");
+                    sectionChoice = scanner.nextLine().toUpperCase().trim();
+                    continue;
+            }
+            break;
         }
-
-        //only want to initiate this once the user has input a number
-        if (amountToCreate != null){
-            OrchestraSection chosenSection = null;
 
             //switch logic to assign the choice the relevant subclass
             switch (sectionChoice){
@@ -69,11 +73,4 @@ public class Main {
                 chosenSection.printSelected();
                 chosenSection.displayChoices(sectionChoice, amountToCreate);
         }
-
-
-
-
-
-
     }
-}
