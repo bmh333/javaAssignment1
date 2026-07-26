@@ -1,6 +1,7 @@
 package com.codefirstgirls;
 
 // create and use an abstract class, or interface
+// fantastic abstract class, ensuring consistency across the instruments
 public abstract class OrchestraSection {
     //shared info for all sections
     //create a class with at least 2 attributes
@@ -21,5 +22,5 @@ public abstract class OrchestraSection {
 
     //abstract method
     public abstract void displayChoices(String sectionName, int selectedNumber);
-
+// lovely use of an abstract method to enforce individual implementation amongst children
 }
