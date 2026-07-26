@@ -1,6 +1,7 @@
 package com.codefirstgirls;
 
 // create an ENUM
+// great enum, lovely comments & use of additional attributes such as instrument types!!
 public enum SectionNames {
     WOODWIND (7),
     STRINGS (4),

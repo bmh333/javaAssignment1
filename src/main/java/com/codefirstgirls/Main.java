@@ -6,7 +6,7 @@ import static com.codefirstgirls.ManageInput.*;
 
 // idea: create objects from instruments as sections of the orchestra
 public class Main {
-
+// would be great to see even more of the functionality in here split out into other classes
     private static Scanner scanner = new Scanner(System.in); // Scanner class is used to get user input
 
     public static void main(String[] args) {
@@ -49,7 +49,7 @@ public class Main {
             }
             break;
         }
-
+// great switch statement
             //switch logic to assign the choice the relevant subclass
             switch (sectionChoice){
                 case("BRASS"):
